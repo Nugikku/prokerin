@@ -1,0 +1,757 @@
+{
+ "pk": [
+  {
+   "n": "Melaksanakan sholat fardhu secara berjamaah di masjid / mushola.",
+   "c": "DONE di masjid",
+   "s": "Selesai",
+   "id": 1
+  },
+  {
+   "n": "Bimbingan membaca Al Quran dengan metode Tsaqifa bagi anak-anak",
+   "c": "DONE di TPA",
+   "s": "Selesai",
+   "id": 2
+  },
+  {
+   "n": "Pengajaran hafalan surat-surat pendek serta pendampingan kegiatan TPA",
+   "c": "DONE di TPA",
+   "s": "Selesai",
+   "id": 3
+  },
+  {
+   "n": "Mengikuti dan membantu pelaksanaan pengajian rutin di masyarakat",
+   "c": "GANTI: Toleransi dan sikap saling menghargai antar umat beragama dalam kehidupan dengan mengikuti ibadah di Kapel Santo Yusuf | DONE",
+   "s": "Selesai",
+   "id": 4
+  },
+  {
+   "n": "Pendampingan bacaan dan gerakan sholat wajib untuk anak-anak.",
+   "c": "TPA",
+   "s": "Terjadwal",
+   "id": 5
+  },
+  {
+   "n": "Pembelajaran dan praktik tata cara wudhu dan tayamum yang benar sesuai syariat.",
+   "c": "DONE DI TPA",
+   "s": "Selesai",
+   "id": 6
+  },
+  {
+   "n": "Kegiatan mengaji bersama antara mahasiswa KKN di posko.",
+   "c": "DONE di POSKO",
+   "s": "Selesai",
+   "id": 7
+  },
+  {
+   "n": "Belajar Kisah Nabi Musa AS dan Akhlak Terpuji.",
+   "c": "SD",
+   "s": "Terjadwal",
+   "id": 8
+  },
+  {
+   "n": "Lomba mewarnai kaligrafi untuk anak-anak sekolah dasar.",
+   "c": "SD",
+   "s": "Terjadwal",
+   "id": 9
+  },
+  {
+   "n": "Pengajaran dan pembiasaan hafalan doa-doa sehari-hari.",
+   "c": "DONE di TPA",
+   "s": "Selesai",
+   "id": 10
+  },
+  {
+   "n": "Pelatihan dan praktik mengumandangkan adzan bagi anak-anak.",
+   "c": "TPA",
+   "s": "Terjadwal",
+   "id": 11
+  },
+  {
+   "n": "Kerja bakti membersihkan tempat ibadah.",
+   "c": "Kerja bakti membersihkan Masjid Al Abidin | DONE",
+   "s": "Selesai",
+   "id": 12
+  },
+  {
+   "n": "Pendampingan bacaan dan gerakan sholat jenazah untuk anak-anak sekolah dasar.",
+   "c": "TPA",
+   "s": "Terjadwal",
+   "id": 13
+  },
+  {
+   "n": "Mengikuti kegiatan yasinan di Desa Tepus.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 14
+  },
+  {
+   "n": "Wawancara dengan perangkat desa dan masyarakat mengenai profil desa, potensi desa, dan kebutuhan masyarakat desa Tepus.",
+   "c": "Wawancara dengan Pak  Dukuh Tepus 2 mengenai profil desa, potensi desa, dan kebutuhan masyarakat Padukuhan Tepus 2 | DONE",
+   "s": "Selesai",
+   "id": 15
+  },
+  {
+   "n": "Pertemuan dan diskusi bersama Karang Taruna tentang rencana program kerja.",
+   "c": "14 desember",
+   "s": "Terjadwal",
+   "id": 16
+  },
+  {
+   "n": "Sosialisasi penggunaan Bahasa Indonesia yang baik dan benar dalam kehidupan sehari-hari.",
+   "c": "jadi satu waktu | DONE 9 DESEMBER",
+   "s": "Selesai",
+   "id": 17
+  },
+  {
+   "n": "Penyuluhan literasi membaca, menulis dan bercerita tentang kegiatan sehari-hari.",
+   "c": "jadi satu waktu | DONE",
+   "s": "Selesai",
+   "id": 18
+  },
+  {
+   "n": "Pelatihan menulis kalimat dan paragraf sederhana tentang kegiatan sehari-hari.",
+   "c": "jadi satu waktu | DONE",
+   "s": "Selesai",
+   "id": 19
+  },
+  {
+   "n": "Rebranding label produk UMKM di Desa Tepus agar lebih menarik dan sesuai kaidah bahasa.",
+   "c": "menunggu hasil wawancara umkm",
+   "s": "Terjadwal",
+   "id": 20
+  },
+  {
+   "n": "Pembuatan website katalog digital produk UMKM di Desa Tepus dengan deskripsi Bahasa Indonesia.",
+   "c": "",
+   "s": "Belum",
+   "id": 21
+  },
+  {
+   "n": "Pembuatan video profil desa Tepus.",
+   "c": "Mengedit video drone dari pak dukuh",
+   "s": "Terjadwal",
+   "id": 22
+  },
+  {
+   "n": "Penyusunan proposal untuk mengadakan lomba mewarnai kaligrafi.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 23
+  },
+  {
+   "n": "Penyusunan surat izin kegiatan di MI Negeri 6 Gunungkidul",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 24
+  },
+  {
+   "n": "Penyusunan laporan akhir kegiatan KKN di Desa Tepus",
+   "c": "",
+   "s": "Belum",
+   "id": 25
+  },
+  {
+   "n": "Membantu pelaksanaan kegiatan pengajian masyarakat desa Tepus.",
+   "c": "Tidak ada pengajian | REWANG???",
+   "s": "Terjadwal",
+   "id": 26
+  },
+  {
+   "n": "Edukasi pengenalan nilai-nilai Pancasila dalam kehidupan sehari-hari kepada anak-anak sekolah dasar.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 27
+  },
+  {
+   "n": "Permainan edukatif tebak simbol dan bunyi sila Pancasila bersama anak-anak sekolah dasar.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 28
+  },
+  {
+   "n": "Sosialisasi toleransi dan sikap saling menghargai antar sesama dalam kehidupan.",
+   "c": "GANTI: Toleransi dan sikap saling menghargai antar umat beragama dalam kehidupan dengan mengikuti ibadah di Kapel Santo Yusuf | DONE",
+   "s": "Selesai",
+   "id": 29
+  },
+  {
+   "n": "Edukasi penerapan sikap jujur, disiplin, dan bertanggung jawab dalam kehidupan sehari-hari.",
+   "c": "DONE di SD",
+   "s": "Selesai",
+   "id": 30
+  },
+  {
+   "n": "Peningkatan semangat kebersamaan melalui kegiatan gotong royong membersihkan lingkungan.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 31
+  },
+  {
+   "n": "Edukasi keamanan digital dan pencegahan penyebaran hoaks kepada masyarakat.",
+   "c": "GANTI: edukasi pencegahan demam berdarah",
+   "s": "Diganti",
+   "id": 32
+  },
+  {
+   "n": "Membantu pelaksanaan kegiatan Posyandu bersama ibu-ibu PKK.",
+   "c": "Membantu pelaksanaan cek kesehatan gigi bersama ibu-ibu Posyandu | DONE",
+   "s": "Selesai",
+   "id": 33
+  },
+  {
+   "n": "Senam dan kegiatan sehat bersama ibu-ibu PKK.",
+   "c": "tanggal 18",
+   "s": "Terjadwal",
+   "id": 34
+  },
+  {
+   "n": "Penataan dan pemanfaatan pekarangan untuk tanaman obat dan sayur.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 35
+  },
+  {
+   "n": "Diskusi dan perencanaan program kegiatan bersama karang taruna.",
+   "c": "Tanggal 14",
+   "s": "Terjadwal",
+   "id": 36
+  },
+  {
+   "n": "Membantu pelaksanaan kegiatan Posyandu bersama ibu-ibu PKK.",
+   "c": "tanggal 10 desember",
+   "s": "Terjadwal",
+   "id": 37
+  },
+  {
+   "n": "Mengadakan permainan seperti tebak kata alat musik tradisional dan tebak gaya.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 38
+  },
+  {
+   "n": "Membantu dan mendampingi anak-anak mengaji di TPA Desa Tepus.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 39
+  },
+  {
+   "n": "Pengenalan keberagaman budaya Indonesia melalui kegiatan mewarnai pakaian adat bagi anak sekolah dasar.",
+   "c": "DONE di SD",
+   "s": "Selesai",
+   "id": 40
+  },
+  {
+   "n": "Diskusi tentang potensi desa dan masalah lingkungan bersama masyarakat.",
+   "c": "GANTI: Membantu kegiatan rutin bank sampah di Padukuhan Tepus 2 | 11 Desember | DONE",
+   "s": "Selesai",
+   "id": 41
+  },
+  {
+   "n": "Pelaksanaan apel setiap hari senin dan laporan kegiatan harian di kalurahan.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 42
+  },
+  {
+   "n": "Peningkatan semangat kebersamaan melalui kegiatan gotong royong membersihkan lingkungan.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 43
+  },
+  {
+   "n": "Mengasah kreativitas dan wawasan kebangsaan melalui puzzle peta Indonesia.",
+   "c": "DONE | MI",
+   "s": "Selesai",
+   "id": 44
+  },
+  {
+   "n": "Pendampingan belajar dan pengenalan tentang bahaya cyber bullying bagi anak-anak sekolah dasar.",
+   "c": "DONE | MI",
+   "s": "Selesai",
+   "id": 45
+  },
+  {
+   "n": "Edukasi keamanan digital dan pencegahan penyebaran hoaks.",
+   "c": "",
+   "s": "Belum",
+   "id": 46
+  },
+  {
+   "n": "Penataan dan pemanfaatan pekarangan untuk tanaman obat dan sayur.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 47
+  },
+  {
+   "n": "Membuat kesepakatan kelas kreatif bersama siswa-siswi kelas 5 B MI Negeri 6 Gunungkidul tentang tata tertib kelas",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 48
+  },
+  {
+   "n": "Menampilkan cerita inspiratif tokoh kreatif untuk memotivasi anak-anak dan remaja.",
+   "c": "GANTI: STRUKTUR PKK?????",
+   "s": "Diganti",
+   "id": 49
+  },
+  {
+   "n": "Pembuatan website portofolio karang taruna padukuhan Tepus 2.",
+   "c": "GANTI: WEBSITE PROFILE DESA (ONPROGRES)",
+   "s": "Proses",
+   "id": 50
+  },
+  {
+   "n": "Pembuatan peta wilayah Desa Tepus dalam bentuk banner sebagai media informasi.",
+   "c": "peta dukuh tepus 2 cuma minta garis",
+   "s": "Terjadwal",
+   "id": 51
+  },
+  {
+   "n": "Pembaruan struktur organisasi pemerintahan Padukuhan Tepus 2.",
+   "c": "struktur yang baru tinggal menimpa pergantian RT baru saja",
+   "s": "Diganti",
+   "id": 52
+  },
+  {
+   "n": "Pembuatan website katalog digital produk UMKM di Desa Tepus dengan deskripsi Bahasa Indonesia.",
+   "c": "DITANYAKAN LAGI",
+   "s": "Terjadwal",
+   "id": 53
+  },
+  {
+   "n": "Membuat mozaik dari kertas koran bekas untuk melatih kreativitas dan ketelitian.",
+   "c": "DONE",
+   "s": "Selesai",
+   "id": 54
+  },
+  {
+   "n": "Pembuatan kue dari tepung mocaf.",
+   "c": "Tanggal 10 desember | DONE",
+   "s": "Selesai",
+   "id": 55
+  },
+  {
+   "n": "Pengembangan varian rasa dan bentuk camilan dari singkong.",
+   "c": "Tanggal 10 desember | DONE",
+   "s": "Selesai",
+   "id": 56
+  },
+  {
+   "n": "Pembuatan website deteksi dini risiko stunting dan kalkulator status gizi pada balita.",
+   "c": "GANTI: Pembuatan sistem administrasi data kependudukan Padukuhan Tepus 2 (TINGGAL KETEMU BU RISKA) | proses",
+   "s": "Proses",
+   "id": 57
+  },
+  {
+   "n": "Pembuatan desain label produk UMKM lokal.",
+   "c": "GANTI: pembuatan logo Padukuhan Tepus 2 | proses",
+   "s": "Proses",
+   "id": 58
+  }
+ ],
+ "pg": [
+  {
+   "d": "1 Des",
+   "i": [
+    "Penyerahan KKN, perjalanan, istirahat dan bersih-bersih posko"
+   ]
+  },
+  {
+   "d": "2 Des",
+   "i": [
+    "Kunjungan ke kebun Tabulampot Eksotik Azahra sekaligus mencari bibit tanaman toga",
+    "Kunjungan ke rumah pak Dukuh Tepus 2"
+   ]
+  },
+  {
+   "d": "3 Des",
+   "i": [
+    "Pemeriksaan dan pelatihan sikat gigi bersama Puskesmas Tepus 2 di RA Masyithoh Tepus",
+    "Bertemu dengan Pak Lurah di Kelurahan Tepus",
+    "Mengunjungi rumah pak RW"
+   ]
+  },
+  {
+   "d": "4 Des",
+   "i": [
+    "Kerja bakti membersihkan makam dan lingkungan bersama warga Tepus 2",
+    "Pemberian bibit tanaman toga",
+    "Kerja bakti membersihkan masjid"
+   ]
+  },
+  {
+   "d": "5 Des",
+   "i": [
+    "Melaksanakan sholat fardhu secara berjamaah di masjid Al Abidin",
+    "Bimbingan membaca Al-Qur'an dengan metode Tsaqifa bagi anak-anak TPA di Masjid Al Abidin",
+    "Pengajaran hafalan surat-surat pendek serta pendampingan kegiatan TPA.",
+    "Kegiatan mengaji bersama antara mahasiswa KKN di posko.",
+    "Pengajaran dan pembiasaan hafalan doa-doa sehari-hari.",
+    "Membantu dan mendampingi anak-anak mengaji di TPA Desa Tepus."
+   ]
+  },
+  {
+   "d": "6 Des",
+   "i": [
+    "Ke kapel gereja",
+    "Praktik wudhu dan tayamum",
+    "Mengajari rukun iman dan rukun islam"
+   ]
+  },
+  {
+   "d": "7 Des",
+   "i": [
+    "Apel hari senin di kelurahan",
+    "Mengunjungi MIN 6 untuk meminta izin kegiatan",
+    "survey UMKM"
+   ]
+  },
+  {
+   "d": "8 Des",
+   "i": [
+    "Wawancara dengan UMKM es teh dan tahu",
+    "Melanjutkan mengerjakan website data kependudukan, membuat logo",
+    "Mempersiapkan PPT, alat, dan bahan yang digunakan di MI"
+   ]
+  },
+  {
+   "d": "9 Des",
+   "i": [
+    "Edukasi pengenalan nillai-nilai pancasila dalam kehidupan sehari-hari",
+    "permainan edukatif tebak simbol dan bunyi pancasila",
+    "Permainan edukatif dan interaktif berupa tebak kata alat musik tradisional serta tebak gaya",
+    "pendampingan belajar dan pengenalan tentang cuber bullying bagi anak-anak MI",
+    "mengasah kratifitas dan wawasan kebangsaan melalui permainan puzzle peta indonesia",
+    "sosialisasi penggunaan bahasa indonesia yang baik dan benar dalam keidupan sehari-hari",
+    "Menyiapkan alat dan bahan untuk membuat kue"
+   ]
+  },
+  {
+   "d": "10 Des",
+   "i": [
+    "Mengikuti kegiatan yasinan di Desa Tepus.",
+    "Belajar Kisah Nabi Musa AS dan Akhlak Terpuji bersama siswa-siswi Kelas 5 B MI Negeri 6 Gunungkidul",
+    "Penyuluhan literasi membaca, menulis dan bercerita tentang kegiatan sehari-hari.",
+    "Pelatihan menulis kalimat dan paragraf sederhana tentang kegiatan sehari-hari.",
+    "Penyusunan proposal untuk mengadakan lomba mewarnai kaligrafi.",
+    "Edukasi penerapan sikap jujur, disiplin, dan bertanggung jawab dalam kehidupan sehari-hari.",
+    "Membantu pelaksanaan kegiatan Posyandu bersama ibu-ibu PKK dan Kader kesehatan",
+    "Pengenalan keberagaman budaya Indonesia melalui kegiatan mewarnai pakaian adat bagi siswa-siswi kelas 5 B MI Negeri 6 Gunungkidul",
+    "Pembuatan kue dari tepung mocaf.",
+    "Pengembangan varian rasa dan bentuk camilan dari singkong."
+   ]
+  },
+  {
+   "d": "11 Des",
+   "i": [
+    "Lomba mewarnai kaligrafi untuk siswa-siswi kelas 5 B MI Negeri 6 Gunungkidul",
+    "Membantu kegiatan rutin bank sampah di Padukuhan Tepus 2",
+    "Membuat kesepakatan kelas kreatif bersama siswa-siswi kelas 5 B MI Negeri 6 Gunungkidul tentang tata tertib kelas",
+    "Membuat mozaik dari kertas koran bekas untuk melatih kreativitas dan ketelitian."
+   ]
+  },
+  {
+   "d": "12 Des",
+   "i": []
+  },
+  {
+   "d": "13 Des",
+   "i": []
+  },
+  {
+   "d": "14 Des",
+   "i": []
+  },
+  {
+   "d": "15 Des",
+   "i": []
+  },
+  {
+   "d": "16 Des",
+   "i": []
+  },
+  {
+   "d": "17 Des",
+   "i": []
+  },
+  {
+   "d": "18 Des",
+   "i": []
+  },
+  {
+   "d": "19 Des",
+   "i": []
+  },
+  {
+   "d": "20 Des",
+   "i": []
+  },
+  {
+   "d": "21 Des",
+   "i": []
+  },
+  {
+   "d": "22 Des",
+   "i": []
+  },
+  {
+   "d": "23 Des",
+   "i": []
+  },
+  {
+   "d": "24 Des",
+   "i": []
+  },
+  {
+   "d": "25 Des",
+   "i": []
+  },
+  {
+   "d": "26 Des",
+   "i": []
+  },
+  {
+   "d": "27 Des",
+   "i": []
+  },
+  {
+   "d": "28 Des",
+   "i": []
+  },
+  {
+   "d": "29 Des",
+   "i": []
+  },
+  {
+   "d": "30 Des",
+   "i": []
+  },
+  {
+   "d": "31 Des",
+   "i": []
+  },
+  {
+   "d": "1 Jan",
+   "i": []
+  },
+  {
+   "d": "2 Jan",
+   "i": []
+  },
+  {
+   "d": "3 Jan",
+   "i": []
+  },
+  {
+   "d": "4 Jan",
+   "i": []
+  },
+  {
+   "d": "5 Jan",
+   "i": []
+  },
+  {
+   "d": "6 Jan",
+   "i": []
+  },
+  {
+   "d": "7 Jan",
+   "i": []
+  },
+  {
+   "d": "8 Jan",
+   "i": []
+  },
+  {
+   "d": "9 Jan",
+   "i": []
+  },
+  {
+   "d": "10 Jan",
+   "i": []
+  },
+  {
+   "d": "11 Jan",
+   "i": []
+  },
+  {
+   "d": "12 Jan",
+   "i": []
+  },
+  {
+   "d": "13 Jan",
+   "i": []
+  },
+  {
+   "d": "14 Jan",
+   "i": []
+  },
+  {
+   "d": "15 Jan",
+   "i": []
+  }
+ ],
+ "ab": [
+  [
+   "Nama",
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  [
+   "Nugroho Saputra Jati",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Muhamad Zakiya Nafis",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Dian Warsiati",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Diva Anandavardini Lintang",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Yenita Cahya Dewi",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "Jaquelino Martins De Jesus A",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "√",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ]
+}

@@ -1,5 +1,5 @@
 'use client';
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useStore, hadirPct } from '../lib/useStore';
 import { streak, lencana } from '../lib/schedule';
 import { importExcel } from '../lib/excel';
@@ -19,7 +19,23 @@ const unduh = (isi, nama, tipe) => {
 export default function Page() {
   const [d, setD, reset] = useStore();
   const [tab, setTab] = useState('dashboard');
+  const [theme, setTheme] = useState('light');
   const [konfirm, setKonfirm] = useState(false);
+
+  useEffect(() => {
+    const saved = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches;
+    const initial = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+    setTheme(initial);
+    document.documentElement.setAttribute('data-theme', initial);
+  }, []);
+
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    localStorage.setItem('theme', next);
+    document.documentElement.setAttribute('data-theme', next);
+  };
   const [boom, setBoom] = useState(false);
   const [pesan, setPesan] = useState('');
   const file = useRef();
@@ -53,6 +69,9 @@ export default function Page() {
       <header className="head">
         <div><h1>KKN 39 Tepus</h1><p className="mu">Kelompok B · Dashboard Program Kerja</p></div>
         <div className="row wrapr">
+          <button type="button" className="btn" onClick={toggleTheme} aria-label="Ganti tema tampilan">
+            {theme === 'dark' ? 'Mode Terang' : 'Mode Gelap'}
+          </button>
           <button className="btn" onClick={() => file.current.click()}>Impor</button>
           <input ref={file} type="file" accept=".json,.xlsx,.xls" hidden onChange={impor} />
           <button className="btn" onClick={csv}>CSV</button>

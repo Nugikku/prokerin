@@ -51,7 +51,7 @@ export default function Page() {
   const csv = () => {
     const q = (s) => `"${String(s ?? '').replace(/"/g, '""')}"`;
     const rows = [['No', 'Proker', 'Status', 'Tanggal', 'Jam', 'PJ', 'Catatan'], ...d.pk.map((x, i) => [i + 1, x.n, x.s, x.tgl, x.jam, x.pj, x.c])];
-    unduh('\ufeff' + rows.map((r) => r.map(q).join(',')).join('\n'), 'proker-kkn-tepus.csv', 'text/csv');
+    unduh('\ufeff' + rows.map((r) => r.map(q).join(',')).join('\n'), 'prokerin-proker.csv', 'text/csv');
   };
   const impor = async (e) => {
     const f = e.target.files[0]; e.target.value = '';
@@ -68,13 +68,13 @@ export default function Page() {
     <main className="wrap">
       {boom && <Confetti />}
       <header className="head">
-        <div><h1>KKN 39 Tepus</h1><p className="mu">Kelompok B · Dashboard Program Kerja</p></div>
+        <div><h1>Prokerin</h1><p className="mu">Penjadwalan & Relasi Program Kerja Organisasi</p></div>
         <div className="row wrapr">
           <ThemeToggle isDark={theme === 'dark'} onToggle={toggleTheme} />
           <button className="btn" onClick={() => file.current.click()}>Impor</button>
           <input ref={file} type="file" accept=".json,.xlsx,.xls" hidden onChange={impor} />
           <button className="btn" onClick={csv}>CSV</button>
-          <button className="btn" onClick={() => unduh(JSON.stringify(d, null, 1), 'cadangan-kkn-tepus.json', 'application/json')}>Cadangan</button>
+          <button className="btn" onClick={() => unduh(JSON.stringify(d, null, 1), 'cadangan-prokerin.json', 'application/json')}>Cadangan</button>
           <button className="btn" onClick={() => (konfirm ? (reset(), setKonfirm(false)) : setKonfirm(true))}>{konfirm ? 'Klik lagi: reset' : 'Reset'}</button>
         </div>
       </header>

@@ -159,8 +159,37 @@ export default function Dashboard({ d, setD, onNavigate }) {
     return ['Semua', ...Array.from(set)];
   }, [activeSchedule]);
 
+  const conflictCount = useMemo(() => {
+    const slotMap = new Map();
+    let conflicts = 0;
+    schedules.forEach((sch) => {
+      sch.items.forEach((it) => {
+        if (!it.date || !it.time) return;
+        const key = `${it.date}|${it.time.trim().toLowerCase()}`;
+        slotMap.set(key, (slotMap.get(key) || 0) + 1);
+      });
+    });
+    slotMap.forEach((count) => {
+      if (count > 1) conflicts += count - 1;
+    });
+    return conflicts;
+  }, [schedules]);
+
   return (
     <section className="dash-shell" aria-label="Dashboard Jadwal Khusus">
+      <div className="card dash-panel" style={{ marginBottom: 16 }}>
+        <div className="dash-panel-head">
+          <div>
+            <h2>Otomasi Penjadwalan Prokerin</h2>
+            <p className="mu">
+              Lebih efisien dari spreadsheet: relasi kategori otomatis, deteksi bentrok jadwal, dan pemantauan progres real-time tanpa rumus manual.
+            </p>
+          </div>
+          <span className="cat-tag">
+            {conflictCount > 0 ? `${conflictCount} potensi bentrok jadwal` : 'Jadwal bebas bentrok'}
+          </span>
+        </div>
+      </div>
       <div className="dash-grid">
         {/* Kolom Kiri: Daftar Jadwal Khusus & Susunan Isi */}
         <div className="dash-main">

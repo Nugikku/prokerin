@@ -5,6 +5,7 @@ import { streak, lencana } from '../lib/schedule';
 import { importExcel } from '../lib/excel';
 import Proker from '../components/Proker';
 import Dashboard from '../components/Dashboard';
+import ThemeToggle from '../components/ThemeToggle';
 import Kalender from '../components/Kalender';
 import Progres from '../components/Progres';
 import Absensi from '../components/Absensi';
@@ -69,9 +70,7 @@ export default function Page() {
       <header className="head">
         <div><h1>KKN 39 Tepus</h1><p className="mu">Kelompok B · Dashboard Program Kerja</p></div>
         <div className="row wrapr">
-          <button type="button" className="btn" onClick={toggleTheme} aria-label="Ganti tema tampilan">
-            {theme === 'dark' ? 'Mode Terang' : 'Mode Gelap'}
-          </button>
+          <ThemeToggle isDark={theme === 'dark'} onToggle={toggleTheme} />
           <button className="btn" onClick={() => file.current.click()}>Impor</button>
           <input ref={file} type="file" accept=".json,.xlsx,.xls" hidden onChange={impor} />
           <button className="btn" onClick={csv}>CSV</button>

@@ -103,3 +103,16 @@ td textarea{border-color:transparent;background:transparent}td textarea:hover{bo
 @media(prefers-reduced-motion:reduce){
   .bar i,.sch-item{transition:none}
 }
+
+/* Theme Toggle Pill */
+.theme-toggle{display:inline-flex;width:64px;height:32px;padding:4px;border-radius:999px;cursor:pointer;transition:background-color .3s,border-color .3s;align-items:center}
+.theme-toggle.is-dark{background:#09090b;border:1px solid #27272a}
+.theme-toggle.is-light{background:#ffffff;border:1px solid #e4e4e7}
+.theme-toggle:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.theme-toggle-track{display:flex;justify-content:space-between;align-items:center;width:100%}
+.theme-toggle-thumb,.theme-toggle-other{display:flex;justify-content:center;align-items:center;width:24px;height:24px;border-radius:999px;transition:transform .3s,background-color .3s,color .3s}
+.theme-toggle.is-dark .theme-toggle-thumb{transform:translateX(0);background:#27272a;color:#ffffff}
+.theme-toggle.is-light .theme-toggle-thumb{transform:translateX(32px);background:#e5e7eb;color:#374151}
+.theme-toggle.is-dark .theme-toggle-other{background:transparent;color:#71717a}
+.theme-toggle.is-light .theme-toggle-other{transform:translateX(-32px);color:#111111}
+@media(prefers-reduced-motion:reduce){.theme-toggle,.theme-toggle-thumb,.theme-toggle-other{transition:none}}

@@ -4,12 +4,13 @@ import { useStore, hadirPct } from '../lib/useStore';
 import { streak, lencana } from '../lib/schedule';
 import { importExcel } from '../lib/excel';
 import Proker from '../components/Proker';
+import Dashboard from '../components/Dashboard';
 import Kalender from '../components/Kalender';
 import Progres from '../components/Progres';
 import Absensi from '../components/Absensi';
 import Confetti from '../components/Confetti';
 
-const TABS = [['proker', 'Proker'], ['kalender', 'Kalender'], ['progres', 'Progres Harian'], ['absensi', 'Absensi']];
+const TABS = [['dashboard', 'Dashboard'], ['proker', 'Proker'], ['kalender', 'Kalender'], ['progres', 'Progres Harian'], ['absensi', 'Absensi']];
 const unduh = (isi, nama, tipe) => {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([isi], { type: tipe })); a.download = nama; a.click();
@@ -17,7 +18,7 @@ const unduh = (isi, nama, tipe) => {
 
 export default function Page() {
   const [d, setD, reset] = useStore();
-  const [tab, setTab] = useState('proker');
+  const [tab, setTab] = useState('dashboard');
   const [konfirm, setKonfirm] = useState(false);
   const [boom, setBoom] = useState(false);
   const [pesan, setPesan] = useState('');
@@ -69,6 +70,7 @@ export default function Page() {
       </section>
       {badges.length > 0 && <div className="row wrapr badges">{badges.map((b) => <span key={b} className="badge2">{b}</span>)}</div>}
       <nav className="tabs">{TABS.map(([k, l]) => (<button key={k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{l}</button>))}</nav>
+      {tab === 'dashboard' && <Dashboard d={d} setD={setD} onNavigate={setTab} />}
       {tab === 'proker' && <Proker d={d} setD={setD} onDone={fire} />}
       {tab === 'kalender' && <Kalender d={d} setD={setD} />}
       {tab === 'progres' && <Progres d={d} setD={setD} />}

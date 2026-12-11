@@ -43,3 +43,52 @@ td textarea{border-color:transparent;background:transparent}td textarea:hover{bo
 .confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
 .confetti i{position:absolute;top:-12px;width:8px;height:14px;border-radius:2px;animation:jatuh linear forwards}
 @keyframes jatuh{to{transform:translateY(105vh) rotate(720deg);opacity:.8}}
+
+/* Dashboard Jadwal Khusus */
+.dash-shell{margin-top:4px}
+.dash-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:16px;align-items:start}
+@media(max-width:860px){.dash-grid{grid-template-columns:1fr}}
+.dash-main,.dash-aside{display:flex;flex-direction:column;gap:16px}
+.dash-panel{padding:18px;gap:14px}
+.dash-panel h2{margin:0;font-size:18px;letter-spacing:-0.01em}
+.dash-panel h3{margin:0;font-size:15px}
+.dash-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.empty-box{background:var(--bl);border:1px dashed var(--bd);border-radius:10px;padding:20px;text-align:left}
+.empty-box.compact{padding:14px}
+.empty-box h3{margin:0 0 6px;font-size:15px}
+.sch-list{display:flex;flex-direction:column;gap:8px}
+.sch-item{display:flex;align-items:stretch;border:1px solid var(--bd);border-radius:10px;background:var(--sf);transition:border-color .15s ease,background-color .15s ease}
+.sch-item:hover{border-color:var(--ac)}
+.sch-item.is-active{border-color:var(--ac);background:var(--bl)}
+.sch-select{flex:1;border:0;background:none;text-align:left;padding:12px 14px;cursor:pointer;color:var(--tx);font:inherit;display:flex;flex-direction:column;gap:4px}
+.sch-select:focus-visible{outline:2px solid var(--ac);outline-offset:-2px;border-radius:10px}
+.sch-title-row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.sch-count{font-size:12px;color:var(--mu);font-variant-numeric:tabular-nums}
+.sch-meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--mu)}
+.sch-del{padding:0 12px;min-width:44px;display:flex;align-items:center;justify-content:center}
+.sch-desc{margin-top:6px;font-size:13px;color:var(--tx)}
+.stack-form{display:flex;flex-direction:column;gap:10px}
+.field{display:flex;flex-direction:column;gap:4px}
+.field label{font-size:12px;font-weight:600;color:var(--mu)}
+.full-btn{width:100%;min-height:42px;font-weight:600}
+.item-form{background:var(--bl);border:1px solid var(--bd);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.item-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:600px){.item-form-grid{grid-template-columns:1fr}}
+.agenda-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.agenda-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--sf)}
+.agenda-row.is-done{opacity:.68}
+.agenda-row.is-done .agenda-title{text-decoration:line-through}
+.agenda-check{display:flex;align-items:flex-start;gap:10px;flex:1;cursor:pointer;min-height:24px}
+.agenda-check input[type="checkbox"]{margin-top:3px;width:16px;height:16px;accent-color:var(--ac);cursor:pointer}
+.agenda-body{display:flex;flex-direction:column;gap:2px;flex:1}
+.agenda-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.agenda-title{font-weight:600}
+.agenda-sub{font-size:12px}
+.cat-tag{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--bl);border:1px solid var(--bd);color:var(--tx)}
+.cat-pool{display:flex;flex-wrap:wrap;gap:6px}
+@media(max-width:720px){
+  .btn,.tabs button,.chip,.sch-select,.x{min-height:44px}
+}
+@media(prefers-reduced-motion:reduce){
+  .bar i,.sch-item{transition:none}
+}
